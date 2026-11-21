@@ -7,3 +7,4 @@
 * [[Diagrama]]
 * [[Herramientas]]
 * [[Stakeholders]]
+* [[Arquitectura]]
